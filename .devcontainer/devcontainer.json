@@ -1,6 +1,6 @@
 {
   "name": "AI SCI 210",
-  "image": "mcr.microsoft.com/devcontainers/python:3.14-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
   "features": {
     "ghcr.io/devcontainers/features/git-lfs:1": {}
   },
